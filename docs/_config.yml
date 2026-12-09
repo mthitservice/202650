@@ -1,0 +1,12 @@
+title: SAP-Daten in Microsoft Fabric
+description: Zusatzmaterial zur DP-700-Schulung von Michael Lindner – Machbarkeit, Musterarchitekturen, Kosten und Betrieb
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+lang: de
+color_scheme: light
+search_enabled: true
+heading_anchors: true
+aux_links:
+  "Repository auf GitHub": "https://github.com/mthitservice/202650"
+footer_content: "Zusatzmaterial zur DP-700-Schulung von Michael Lindner (MCT). Fiktives Musterunternehmen. Alle Preis- und Statusangaben mit Stand 9. Dezember 2026, vor Entscheidungen bitte an den verlinkten Microsoft- und SAP-Quellen prüfen."

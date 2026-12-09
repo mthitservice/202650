@@ -1,0 +1,6 @@
+claude.md
+/quellen
+.claude/
+__pycache__/
+docs/_site/
+.jekyll-cache/
